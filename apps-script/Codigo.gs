@@ -2,7 +2,7 @@
  * CORAL CIDADÃ – recebe os registros do app e grava na planilha e no Drive.
  *
  * COMO INSTALAR (uma vez):
- * 1. Planilha já criada: "Scuba Ciência Cidadã – registros", na pasta "Scuba Ciência Cidadã" do Drive.
+ * 1. Planilha já criada: "Coral Cidadã – registros", na pasta "Coral Cidadã" do Drive.
  *    PLANILHA_ID   = 1VxsqZDtFkKTnOtBbXuhKwPGGOPmif6np5cz-RHOJHY8
  * 2. Pasta das fotos já criada: "Fotos", dentro da mesma pasta.
  *    PASTA_FOTOS_ID = 1K1dlnEHGev02o3sZvRClzqNBJo8M-J9p
@@ -92,7 +92,7 @@ function doPost(e) {
 }
 
 function doGet() {
-  return resposta_({ ok: true, app: "Scuba Ciência Cidadã" });
+  return resposta_({ ok: true, app: "Coral Cidadã" });
 }
 
 function resposta_(obj) {
