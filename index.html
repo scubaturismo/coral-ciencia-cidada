@@ -60,6 +60,7 @@
   .esp .img{height:44px;border-radius:8px;background:linear-gradient(135deg,#cfe4ee,#a9cddd);display:flex;align-items:center;justify-content:center;color:var(--mar);font-size:11px;margin-bottom:6px}
   .esp b{display:block;font-size:13.5px;line-height:1.2}
   .esp i{font-size:12px;color:var(--cinza)}
+  .esp .cred{display:block;font-size:9.5px;line-height:1.25;color:var(--cinza);margin-top:4px}
   .esp .selo{position:absolute;top:6px;right:6px;font-size:11px;font-weight:700;padding:2px 7px;border-radius:999px;display:none}
   .esp.vi{border-color:var(--ok);background:#eef8f2}
   .esp.vi .selo{display:block;background:var(--ok);color:#fff}
@@ -94,7 +95,7 @@
 <script src="config.js"></script>
 <script>
 const CFG = window.CORAL_CONFIG;
-const ESPECIES = CFG.ESPECIES.map(e=>({g:e.grupo,n:e.nome,c:e.cientifico,f:e.foto}));
+const ESPECIES = CFG.ESPECIES.map(e=>({g:e.grupo,n:e.nome,c:e.cientifico,f:e.foto,cr:e.credito||""}));
 const PASSOS = ["termo","saida","foto","especies","ambiente","revisao"];
 const st = {
   i:-1, aceite:false, maior:null,
@@ -175,7 +176,7 @@ const TELAS = {
     <p class="sub">Marque as espécies que vocês localizaram juntos no banner.</p>
     <div class="legenda">Toque uma vez: <b style="color:var(--ok)">Vi</b>. Toque de novo: <b style="color:var(--duvida)">Acho que vi</b>. Toque mais uma vez para desmarcar.</div>
     ${grupos.map(g=>`<div class="grupo-tit">${g}</div><div class="especies">${
-      ESPECIES.map((e,k)=>e.g!==g?"":`<div class="esp ${st.esp[k]||''}" data-k="${k}"><span class="selo">${st.esp[k]==='vi'?'Vi':'Acho que vi'}</span>${e.f?`<img src="${e.f}" alt="">`:`<div class="img">sem foto</div>`}<b>${e.n}</b><i>${e.c}</i></div>`).join("")
+      ESPECIES.map((e,k)=>e.g!==g?"":`<div class="esp ${st.esp[k]||''}" data-k="${k}"><span class="selo">${st.esp[k]==='vi'?'Vi':'Acho que vi'}</span>${e.f?`<img src="${e.f}" alt="">`:`<div class="img">sem foto</div>`}<b>${e.n}</b><i>${e.c}</i>${e.f&&e.cr?`<small class="cred">${e.cr}</small>`:""}</div>`).join("")
     }</div>`).join("")}
     <div class="card" style="margin-top:16px"><label class="campo">Você viu algum coral branco, como se estivesse desbotado?</label>${opcoes("branco",["Sim","Não","Não reparei"])}</div>`;
   },

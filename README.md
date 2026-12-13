@@ -21,9 +21,13 @@ Inspirado no [CarangApp](https://elsonjr18.github.io/monitoramento-caranguejo-no
 | `sw.js` | Guarda o app no celular para funcionar sem internet |
 | `apps-script/Codigo.gs` | Código que recebe os registros na planilha (instruções no início do arquivo) |
 
+## Espécies
+
+A lista do app tem 42 espécies que os turistas podem ver no snorkel da Pedra Grande. A maioria foi registrada no Parcel das Paredes pelo levantamento de biodiversidade marinha do Banco dos Abrolhos (RAP, Conservation International, 2000; dados no [OBIS](https://obis.org/dataset/bb4ebc3d-cb96-4bd6-af0f-d7d645803657)). Tartarugas, ouriço, zoantídeo, baleia-jubarte e peixe-leão (invasor) foram acrescentados pela equipe. As fotos têm licença livre e os créditos estão em [CREDITOS.md](CREDITOS.md).
+
 ## Como trocar as espécies
 
-Edite a lista `ESPECIES` em `config.js`. Para pôr foto, envie a imagem para a pasta `especies/` e escreva o caminho no campo `foto`, por exemplo `"especies/coral-cerebro.jpg"`.
+Edite a lista `ESPECIES` em `config.js`. Para pôr foto, envie a imagem para a pasta `especies/` e escreva o caminho no campo `foto`, por exemplo `"especies/coral-cerebro.jpg"`, e o autor e a licença no campo `credito`. Para a foto funcionar sem internet, inclua o arquivo na lista `ARQUIVOS` de `sw.js`.
 
 Depois de mudar qualquer arquivo, aumente a versão na primeira linha de `sw.js` (por exemplo, de `coral-cidada-v1` para `coral-cidada-v2`). Assim os celulares baixam a versão nova.
 
