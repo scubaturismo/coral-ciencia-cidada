@@ -26,6 +26,7 @@ window.CORAL_CONFIG = {
     { grupo: "Corais", nome: "Coral-vela", cientifico: "Mussismilia harttii", foto: "especies/mussismilia-harttii.jpg", credito: "Foto: João D'Andretta (CC BY)" },
     { grupo: "Corais", nome: "Coral-casca-de-jaca", cientifico: "Montastraea cavernosa", foto: "especies/montastraea-cavernosa.jpg", credito: "Foto: João D'Andretta (CC BY)" },
     { grupo: "Corais", nome: "Coral-estrela", cientifico: "Siderastrea stellata", foto: "especies/siderastrea-stellata.jpg", credito: "Foto: Diogo Luiz (CC BY)" },
+    { grupo: "Corais", nome: "Coral-barriguinha", cientifico: "Favia gravida", foto: "especies/favia-gravida.jpg", credito: "Foto: Nicola Crockford (CC BY)" },
     { grupo: "Corais", nome: "Coral-de-fogo", cientifico: "Millepora alcicornis", foto: "especies/millepora-alcicornis.jpg", credito: "Foto: agujaceratops (CC BY)" },
     { grupo: "Gorgônias, anêmonas e zoantídeos", nome: "Gorgônia-orelha-de-elefante", cientifico: "Phyllogorgia dilatata", foto: "especies/phyllogorgia-dilatata.jpg", credito: "Foto: João D'Andretta (CC BY)" },
     { grupo: "Gorgônias, anêmonas e zoantídeos", nome: "Anêmona-gigante", cientifico: "Condylactis gigantea", foto: "especies/condylactis-gigantea.jpg", credito: "Foto: João D'Andretta (CC BY)" },
