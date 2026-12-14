@@ -21,13 +21,13 @@ window.CORAL_CONFIG = {
   //   credito: autor e licença da foto (obrigatório quando a foto não é da Scuba)
   // Créditos completos das fotos em CREDITOS.md.
   ESPECIES: [
-    { grupo: "Corais", nome: "Coral-cérebro-bahia", cientifico: "Mussismilia braziliensis", foto: "especies/mussismilia-braziliensis.jpg", credito: "Foto: bewambay (CC BY)" },
+    { grupo: "Corais", nome: "Coral-cérebro-bahia", cientifico: "Mussismilia braziliensis", foto: "especies/mussismilia-braziliensis.jpg", credito: "Foto: Scuba Turismo" },
     { grupo: "Corais", nome: "Coral-cérebro-brasil", cientifico: "Mussismilia hispida", foto: "especies/mussismilia-hispida.jpg", credito: "Foto: João D'Andretta (CC BY)" },
     { grupo: "Corais", nome: "Coral-vela", cientifico: "Mussismilia harttii", foto: "especies/mussismilia-harttii.jpg", credito: "Foto: João D'Andretta (CC BY)" },
     { grupo: "Corais", nome: "Coral-casca-de-jaca", cientifico: "Montastraea cavernosa", foto: "especies/montastraea-cavernosa.jpg", credito: "Foto: João D'Andretta (CC BY)" },
     { grupo: "Corais", nome: "Coral-estrela", cientifico: "Siderastrea stellata", foto: "especies/siderastrea-stellata.jpg", credito: "Foto: Diogo Luiz (CC BY)" },
     { grupo: "Corais", nome: "Coral-barriguinha", cientifico: "Favia gravida", foto: "especies/favia-gravida.jpg", credito: "Foto: Nicola Crockford (CC BY)" },
-    { grupo: "Corais", nome: "Coral-de-fogo", cientifico: "Millepora alcicornis", foto: "especies/millepora-alcicornis.jpg", credito: "Foto: agujaceratops (CC BY)" },
+    { grupo: "Corais", nome: "Coral-de-fogo", cientifico: "Millepora alcicornis", foto: "especies/millepora-alcicornis.jpg", credito: "Foto: Scuba Turismo" },
     { grupo: "Gorgônias, anêmonas e zoantídeos", nome: "Gorgônia-orelha-de-elefante", cientifico: "Phyllogorgia dilatata", foto: "especies/phyllogorgia-dilatata.jpg", credito: "Foto: João D'Andretta (CC BY)" },
     { grupo: "Gorgônias, anêmonas e zoantídeos", nome: "Anêmona-gigante", cientifico: "Condylactis gigantea", foto: "especies/condylactis-gigantea.jpg", credito: "Foto: João D'Andretta (CC BY)" },
     { grupo: "Gorgônias, anêmonas e zoantídeos", nome: "Baba-de-boi (zoantídeo)", cientifico: "Palythoa caribaeorum", foto: "especies/palythoa-caribaeorum.jpg", credito: "Foto: João D'Andretta (CC BY)" },
@@ -62,6 +62,8 @@ window.CORAL_CONFIG = {
     { grupo: "Outros invertebrados", nome: "Ouriço-preto", cientifico: "Echinometra lucunter", foto: "especies/echinometra-lucunter.jpg", credito: "Foto: João D'Andretta (CC BY)" },
     { grupo: "Tartarugas", nome: "Tartaruga-verde", cientifico: "Chelonia mydas", foto: "especies/chelonia-mydas.jpg", credito: "Foto: Donald Davesne (CC BY)" },
     { grupo: "Tartarugas", nome: "Tartaruga-de-pente", cientifico: "Eretmochelys imbricata", foto: "especies/eretmochelys-imbricata.jpg", credito: "Foto: João D'Andretta (CC BY)" },
+    { grupo: "Tartarugas", nome: "Tartaruga-cabeçuda", cientifico: "Caretta caretta", foto: "especies/caretta-caretta.jpg", credito: "Foto: Michael Bommerer (CC BY)" },
+    { grupo: "Tartarugas", nome: "Tartaruga-oliva", cientifico: "Lepidochelys olivacea", foto: "especies/lepidochelys-olivacea.jpg", credito: "Foto: Ignacio Moreira Loera (CC BY-SA)" },
     { grupo: "Baleias", nome: "Baleia-jubarte", cientifico: "Megaptera novaeangliae", foto: "especies/megaptera-novaeangliae.jpg", credito: "Foto: domínio público (CC0)" },
     { grupo: "Espécie invasora", nome: "Peixe-leão", cientifico: "Pterois volitans", foto: "especies/pterois-volitans.jpg", credito: "Foto: domínio público (CC0)" }
   ]

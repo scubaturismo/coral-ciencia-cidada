@@ -23,7 +23,7 @@ Inspirado no [CarangApp](https://elsonjr18.github.io/monitoramento-caranguejo-no
 
 ## Espécies
 
-A lista do app tem 43 espécies que os turistas podem ver no snorkel da Pedra Grande. A maioria foi registrada no Parcel das Paredes pelo levantamento de biodiversidade marinha do Banco dos Abrolhos (RAP, Conservation International, 2000; dados no [OBIS](https://obis.org/dataset/bb4ebc3d-cb96-4bd6-af0f-d7d645803657)). Tartarugas, ouriço, zoantídeo, baleia-jubarte e peixe-leão (invasor) foram acrescentados pela equipe. As fotos têm licença livre e os créditos estão em [CREDITOS.md](CREDITOS.md).
+A lista do app tem 45 espécies que os turistas podem ver no snorkel da Pedra Grande. A maioria foi registrada no Parcel das Paredes pelo levantamento de biodiversidade marinha do Banco dos Abrolhos (RAP, Conservation International, 2000; dados no [OBIS](https://obis.org/dataset/bb4ebc3d-cb96-4bd6-af0f-d7d645803657)). Tartarugas, ouriço, zoantídeo, baleia-jubarte e peixe-leão (invasor) foram acrescentados pela equipe. As fotos do coral-cérebro-bahia e do coral-de-fogo são da Scuba Turismo (colônias monitoradas na Pedra Grande, 14/11/2026); as demais têm licença livre e os créditos estão em [CREDITOS.md](CREDITOS.md).
 
 ## Como trocar as espécies
 
